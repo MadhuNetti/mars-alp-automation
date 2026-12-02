@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>week43, week44 &amp; week45 results sha values</title>
+<style>
+  body  { background:#ffffff; color:#000000; font-family:Calibri, Arial, sans-serif; font-size:11pt; }
+  table { border-collapse:collapse; margin:4px 0 12px 0; }
+  th, td { border:1px solid #a6a6a6; padding:3px 10px; background:#ffffff; color:#000000;
+           font-family:Calibri, Arial, sans-serif; font-size:11pt; }
+  th    { background:#d9d9d9; font-weight:bold; text-align:left; }
+  td.n  { text-align:right; }
+  tr.t td { font-weight:bold; }
+  td.sub { padding-left:22px; }
+  p     { margin:0 0 8px 0; }
+  ul    { margin:0 0 8px 0; }
+</style>
+</head>
+<body>
+
+<p>Hi Navin,</p>
+
+<p>Please find attached the Sha values for Week 43, Week 44 and Week 45 (week43_final.xlsx, week44_final.xlsx and week45_final.xlsx), covering Oct 18 &ndash; Nov 7, 2026.</p>
+
+<p>Each workbook has three sheets:</p>
+<ul>
+  <li><b>Metrics</b> &mdash; summary of that week's numbers</li>
+  <li><b>Raw Data</b> &mdash; full data pull (no de-duplication)</li>
+  <li><b>Results</b> &mdash; the flagged assets with ALP details, SHA values, and verdicts</li>
+</ul>
+
+<p><b>Summary</b></p>
+<p>For each week, the raw data was de-duplicated on asset ID, and assets flagged as malicious by at least one engine (AIMS / Trend Micro / ESET) were looked up in ALP to collect their SHA values.</p>
+
+<table>
+  <tr><th>Week</th><th>Week 43 (Oct 18&ndash;24)</th><th>Week 44 (Oct 25&ndash;31)</th><th>Week 45 (Nov 1&ndash;7)</th></tr>
+  <tr><td>Raw data rows</td><td class="n">6,525</td><td class="n">7,544</td><td class="n">8,138</td></tr>
+  <tr class="t"><td>Flagged assets</td><td class="n">353</td><td class="n">695</td><td class="n">780</td></tr>
+</table>
+
+<p>Asset lookup results (where the SHA was found in ALP):</p>
+<table>
+  <tr><th>Source</th><th>Week 43</th><th>Week 44</th><th>Week 45</th></tr>
+  <tr><td>Manual Workflow</td><td class="n">262</td><td class="n">534</td><td class="n">655</td></tr>
+  <tr><td>Automated Workflow</td><td class="n">66</td><td class="n">113</td><td class="n">54</td></tr>
+  <tr><td>Binary Tab</td><td class="n">14</td><td class="n">34</td><td class="n">37</td></tr>
+  <tr><td>Manual Check (not found in ALP)</td><td class="n">10</td><td class="n">5</td><td class="n">25</td></tr>
+  <tr><td>Manual Check (no ASIN in raw data)</td><td class="n">1</td><td class="n">9</td><td class="n">9</td></tr>
+  <tr class="t"><td>Total</td><td class="n">353</td><td class="n">695</td><td class="n">780</td></tr>
+</table>
+
+<p>SHA values were collected for 342 (97%), 681 (98%) and 746 (96%) assets respectively.</p>
+
+<p>Trend Micro reach-out:</p>
+<table>
+  <tr><th>Status</th><th>Week 43</th><th>Week 44</th><th>Week 45</th></tr>
+  <tr><td>Reach-out done (verdict received)</td><td class="n">118</td><td class="n">182</td><td class="n">80</td></tr>
+  <tr><td class="sub">&mdash; Malicious</td><td class="n">85</td><td class="n">103</td><td class="n">72</td></tr>
+  <tr><td class="sub">&mdash; Safe</td><td class="n">33</td><td class="n">79</td><td class="n">8</td></tr>
+  <tr><td>Reach-out pending (awaiting verdict)</td><td class="n">235</td><td class="n">513</td><td class="n">700</td></tr>
+</table>
+
+<p><b>Notes</b></p>
+<ul>
+  <li>The "Manual Check (not found in ALP)" assets could not be located in any in-window version of the app and may need a manual review.</li>
+  <li>The "no ASIN" assets came through without an ASIN in the raw data. They were searched in ALP by package name, but the assets were not found.</li>
+  <li>Reach-out is still pending on 235, 513 and 700 assets respectively. Week 45 is the most recent, so most of its verdicts are still to come. I'll follow up once those come in.</li>
+</ul>
+
+<p>Thanks,<br>Madhu N</p>
+
+</body>
+</html>
